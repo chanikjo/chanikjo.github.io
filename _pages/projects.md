@@ -234,7 +234,7 @@ nav_order: 1
 
 <span style="font-size:12.0pt"><span style="color:#222">with&nbsp;<a href = "https://sites.google.com/site/gao515515/">Zhenyu Gao</a>, Yuyi He, and <a href = "https://yoshionozawa.github.io/">Yoshio Nozawa</a></span></span> 
 
-<span style="font-size:11.0pt"><span style="color:#666">Presentation: UNSW Asset Pricing Workshop (2026, scheduled), SFR (2026), Inaugural KAIST Finance Alumni Conference (2026), Asian FA (2026), Workshop on Climate Risk, Sustainability, and Real Estate (2026), SBFC (2024), LU-JNU Joint Conference for Sustainable Finance and Development in the Digital Era (2024),  CUHK (2024), KFA Autumn Conference (2024)  </span></span>
+<span style="font-size:11.0pt"><span style="color:#666">Presentation: UNSW Asset Pricing Workshop (2026, scheduled), SFR (2026), Inaugural KAIST Finance Alumni Conference (2026), Asian FA (2026), Workshop on Climate Risk, Sustainability, and Real Estate (2026), SBFC (2024), LU-JNU Joint Conference for Sustainable Finance and Development in the Digital Era (2024), CUHK (2024), KFA Autumn Conference (2024)  </span></span>
 
 <span style="font-size:12.0pt"><span style="color:#222"><em style="color:#222">Best Paper Award, Korean Finance Association Autumn Conference (2024)</em></span></span>
 
@@ -290,7 +290,7 @@ nav_order: 1
 
 <span style="font-size:12.0pt"><span style="color:#222">with&nbsp;<a href = "https://sites.google.com/site/cenling/">Ling Cen</a>, <a href = "https://discover.research.utoronto.ca/21924-bing-han">Bing Han</a>, and <a href = "https://sites.google.com/view/yanruhan/">Yanru Han</a></span></span> 
 
-<span style="font-size:11.0pt"><span style="color:#666">Presentation: University of North Carolina Charlotte (2026), CICF (2026), ABFER (2026), FinTech and Behavioral Finance Conference (2026), University of Connecticut (2026), City University of Hong Kong (2026), Three Asian Countries Finance Conference (2025), The 3rd Annual Conference on Capital Market Research in the Era of AI (2025), Hong Kong Conference on FinTech, AI & Big Data in Business (2025), PBCSF Tsinghua University (2025), Asian FA (2025), SKKU (2024), Yonsei University (2024)</span></span>
+<span style="font-size:11.0pt"><span style="color:#666">Presentation: University of Melbourne (2027, scheduled), University of North Carolina Charlotte (2026), CICF (2026), ABFER (2026), FinTech and Behavioral Finance Conference (2026), University of Connecticut (2026), City University of Hong Kong (2026), Three Asian Countries Finance Conference (2025), The 3rd Annual Conference on Capital Market Research in the Era of AI (2025), Hong Kong Conference on FinTech, AI & Big Data in Business (2025), PBCSF Tsinghua University (2025), Asian FA (2025), SKKU (2024), Yonsei University (2024)</span></span>
 
 <span style="font-size:12.0pt"><span style="color:#222">Institutions, Data Scientists, and Stock Price Informativeness, <a href = "../assets/bibliography/cen2024data.txt">[+ bibtex]</a></span></span>
 
